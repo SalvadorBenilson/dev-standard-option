@@ -1,13 +1,9 @@
-# Donos de código — revisão obrigatória em PRs que tocam estes caminhos.
-# Substitua pelos utilizadores/equipas reais do projecto.
+# Proteção de Governança Arquitetural — Vanguard Tech
+# Criado por: Benilson Salvador (Vanguard Tech)
+# Alterações nas regras de IA, skills, ADRs e infraestrutura exigem aprovação da Arquitetura Principal.
 
-* @vanguardit/core-team
-
-/backend/ @vanguardit/backend
-/frontend/ @vanguardit/frontend
-/infra/ @vanguardit/devops
-/data/ @vanguardit/backend
-
-/.github/ @vanguardit/devops
-/docs/ @vanguardit/tech-leads
-/scripts/server/ @vanguardit/devops
+/CLAUDE.md                  @SalvadorBenilson
+/.claude/                   @SalvadorBenilson
+/docs/adr/                  @SalvadorBenilson
+/Dockerfile*                @SalvadorBenilson
+/docker-compose*.yml        @SalvadorBenilson
